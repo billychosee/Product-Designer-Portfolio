@@ -2504,12 +2504,14 @@ function Footer() {
       style={{
         borderTop: "1px solid #1C2540",
         background: "#060912",
+        paddingTop: "80px",
+        paddingBottom: "40px",
       }}
     >
       <div
         className="container footer-grid-mobile"
         style={{
-          paddingTop: "80px",
+          paddingTop: 0,
           display: "grid",
           gridTemplateColumns: "1fr 1fr 1fr",
           gap: 64,
