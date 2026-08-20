@@ -1,0 +1,10 @@
+{
+  "description": "Showcase your design expertise with a sleek portfolio landing page and case study template, tailored for product designers in fintech and digital products.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
