@@ -118,7 +118,7 @@ function Nav() {
           <span
             style={{ fontWeight: 600, fontSize: 14, letterSpacing: "-0.02em" }}
           >
-            billly
+            Billy Kadyamatimba
           </span>
         </div>
 
@@ -284,7 +284,7 @@ function Hero() {
                 color: "#E8EAF0",
               }}
             >
-              billly
+              Billy
               <br />
               <span
                 style={{
@@ -2544,7 +2544,7 @@ function Footer() {
               </span>
             </div>
             <span style={{ fontWeight: 600, fontSize: 15, color: "#E8EAF0" }}>
-              billly
+              Billy Kadyamatimba
             </span>
           </div>
           <p
@@ -2695,7 +2695,7 @@ function Footer() {
         }}
       >
         <span className="mono-font" style={{ fontSize: 10, color: "#3D4A6A" }}>
-          © 2026 billly · Designed in Figma, built in React
+          © 2026 Billy Kadyamatimba · Designed in Figma, built in React
         </span>
         <span className="mono-font" style={{ fontSize: 10, color: "#3D4A6A" }}>
           Portfolio v2.4 · Last updated Aug 2026
