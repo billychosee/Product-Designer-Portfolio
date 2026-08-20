@@ -527,6 +527,12 @@ body {
 .tab-nav-scroll {
   overflow-x: auto;
   scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tab-nav-scroll button {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Ensure horizontal scroll for journey map on small screens */

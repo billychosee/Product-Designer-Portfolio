@@ -520,7 +520,7 @@ function CaseStudy() {
           background: "#0F1525",
           padding: 4,
           borderRadius: 12,
-          width: "fit-content",
+          width: "100%",
           border: "1px solid #1C2540",
           overflowX: "auto",
         }}
@@ -540,6 +540,8 @@ function CaseStudy() {
               transition: "all 0.15s",
               background: tab === i ? "#1C2540" : "transparent",
               color: tab === i ? "#E8EAF0" : "#6B7A99",
+              whiteSpace: "nowrap",
+              flexShrink: 0,
             }}
           >
             {t}
